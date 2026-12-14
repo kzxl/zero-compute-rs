@@ -1,6 +1,6 @@
 # `zero-compute`
 
-Cache-aware schedulers, CPU/GPU execution primitives, and device runtime for `ZeroCompute-rs` (`lib` name: `zero_compute_core`).
+Cache-aware schedulers, CPU/GPU execution primitives, and device runtime for `zero-compute-rs` (`lib` name: `zero_compute_core`).
 
 ## Modules
 
@@ -14,5 +14,5 @@ Cache-aware schedulers, CPU/GPU execution primitives, and device runtime for `Ze
 
 ```toml
 [dependencies]
-zero-compute = { git = "https://github.com/kzxl/ZeroCompute-rs.git", tag = "v0.1.0" }
+zero-compute = { git = "https://github.com/kzxl/zero-compute-rs.git", tag = "v0.1.0" }
 ```

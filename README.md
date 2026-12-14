@@ -3,7 +3,7 @@
 > **High-performance Rust compute substrate: cache-tiled GEMM, FlashAttention-2, quantized GEMV, Int8 Edge AI, real-time DSP/FFT, and C/Python FFI bindings.**
 
 [![Crates](https://img.shields.io/badge/Crates-5-0284c7.svg)](Cargo.toml)
-[![Depends on](https://img.shields.io/badge/Core-ZeroCore--rs-64748b.svg)](https://github.com/kzxl/ZeroCore-rs)
+[![Depends on](https://img.shields.io/badge/Core-zero-core--rs-64748b.svg)](https://github.com/kzxl/zero-core-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -24,9 +24,9 @@
 
 ```toml
 [dependencies]
-zero-tensor = { git = "https://github.com/kzxl/ZeroCompute-rs.git", tag = "v0.1.0" }
-zero-dsp = { git = "https://github.com/kzxl/ZeroCompute-rs.git", tag = "v0.1.0" }
-zero-tinyai = { git = "https://github.com/kzxl/ZeroCompute-rs.git", tag = "v0.1.0" }
+zero-tensor = { git = "https://github.com/kzxl/zero-compute-rs.git", tag = "v0.1.0" }
+zero-dsp = { git = "https://github.com/kzxl/zero-compute-rs.git", tag = "v0.1.0" }
+zero-tinyai = { git = "https://github.com/kzxl/zero-compute-rs.git", tag = "v0.1.0" }
 ```
 
 ---

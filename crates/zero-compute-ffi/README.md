@@ -5,7 +5,7 @@ Universal panic-shielded C-ABI FFI gateway (`zc_*`) producing `zero_compute.dll`
 ## Features
 
 - Default: Exports core compute, SIMD, and tensor C-ABI functions (`include/zero_compute.h`).
-- `graphics` *(optional)*: Re-exports `zero-graphics-ffi` (`zg_*`) symbols from `ZeroMedia-rs` into the same shared library.
+- `graphics` *(optional)*: Re-exports `zero-graphics-ffi` (`zg_*`) symbols from `zero-media-rs` into the same shared library.
 
 ## Building
 

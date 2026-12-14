@@ -12,5 +12,5 @@ Real-time Digital Signal Processing suite (`#![no_std]` capable).
 
 ```toml
 [dependencies]
-zero-dsp = { git = "https://github.com/kzxl/ZeroCompute-rs.git", tag = "v0.1.0" }
+zero-dsp = { git = "https://github.com/kzxl/zero-compute-rs.git", tag = "v0.1.0" }
 ```
